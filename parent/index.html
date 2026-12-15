@@ -163,6 +163,12 @@ input,select{font:inherit;font-size:15px;padding:8px 10px;border-radius:9px;
 .qrow.unread{background:var(--amber-soft,#FDEEDC)}
 .qrow.unread .mk,.qrow.unread .ga{color:var(--amber,#D9731A)}
 .blk.school{border-top:3px solid var(--good)}
+.blk.comp{border-top:3px solid var(--accent)}
+.blk.comp header a.ptag{text-decoration:none;color:var(--accent);border-color:var(--accent)}
+.cprog{padding:6px 13px 12px}
+.crow{display:grid;grid-template-columns:minmax(120px,200px) 1fr 52px;gap:10px;align-items:center;font-size:13.5px;padding:3px 0}
+.cbar{height:10px;background:var(--surface-2);border-radius:99px;overflow:hidden;border:1px solid var(--line)}
+.cbar i{display:block;height:100%;background:var(--good)}
 .blk.school .nm{color:var(--t-school)}
 .blk.school .pthumb{width:150px;height:200px}
 .lightbox.gal{cursor:default;padding:56px 64px 24px}
@@ -259,6 +265,7 @@ body{background:var(--bg)}
    the question into one letter per line */
 .qhead,.qrow{grid-template-columns:28px minmax(0,1fr) fit-content(48%) 14px fit-content(30%) auto}
 .qrow .ga,.qrow .wa{overflow-wrap:break-word;white-space:normal}
+.qrow .ga .gnote{display:block;font-weight:400;font-size:12px;color:var(--muted);max-width:240px;margin-left:auto}
 /* a written answer (reading, vocabulary) goes on its own line under the
    question, full width, so neither one is squeezed */
 .qrow.text .ga{grid-column:2 / -1;grid-row:2;text-align:left;font-weight:400;
@@ -331,7 +338,7 @@ body{background:var(--bg)}
 var API  = "https://drills-api.anandm401-amazon.workers.dev";
 var KIDS = ["Alvina", "Andrila"];
 var BLOCKS = ["recap", "math", "think", "eng"];
-var LABEL  = { recap:"Recap", math:"Math", think:"Thinking", eng:"English" };
+var LABEL  = { recap:"Recap", math:"Math", think:"Thinking", eng:"English", weekly:"Weekly challenge" };
 
 var KEY = "", kid = KIDS[0], day = "", timer = null, cache = {};
 
@@ -462,7 +469,10 @@ function rowHTML(a){
     '<span class="n">' + a.n + '</span>' +
     '<span class="qq">' + esc(a.q) + (a.ok ? '' : '<span class="rep" hidden></span>') + '</span>' +
     '<span class="ga' + (a.ok ? " ok" : "") + (blank ? " blank" : "") + '">' +
-      esc(blank ? "nothing" : gave) + '</span>' +
+      (function(){ /* "answer  (marker's note)" -> the note on its own quiet line */
+        var m = !blank && /^([\s\S]*?)  \(([\s\S]+)\)$/.exec(gave);
+        return m ? esc(m[1]) + '<small class="gnote">' + esc(m[2]) + '</small>' : esc(blank ? "nothing" : gave);
+      })() + '</span>' +
     '<span class="mk">' + (unread ? "?" : a.want === "" && a.ok ? "✎" : a.ok ? "✓" : "✗") + '</span>' +
     '<span class="wa">' + (a.ok ? "" : esc(a.want)) + '</span>' +
     '<span class="pen"></span>' +
@@ -516,7 +526,9 @@ function columns(rows){
     (sp ? '' : '<div class="nowork">No school pages for this date yet. She adds them from the School uploads card at the top of her day.</div>') +
     '<div class="notehost"></div></section>';
 
-  $("#blocks").innerHTML = schoolHTML + BLOCKS.map(function(b){
+  /* the weekly challenge shows only on the day she sent it */
+  var shown = (papers.weekly || results.weekly) ? BLOCKS.concat(["weekly"]) : BLOCKS;
+  $("#blocks").innerHTML = schoolHTML + '<section class="blk comp" id="comp"></section>' + shown.map(function(b){
     var r = results[b], all = rows[b] || [], ws = wrong[b] || [];
     var pc = r && r.total ? r.got / r.total : 0;
     var missed = all.filter(function(a){ return !a.ok; }).length;
@@ -579,6 +591,7 @@ function columns(rows){
   loadReview();
   paintStuck(d);
   tagRepeats(kid, day);
+  paintComp(kid);
 }
 
 /* "↻ 3rd time": the same kind of mistake on earlier days, so a pattern
@@ -735,6 +748,44 @@ function loadNotes(){
 }
 
 function cssq(s){ return String(s).replace(/"/g, '\\"'); }
+
+/* Weekly challenge (v37): this week's pack to print, and how she has done
+   on each competition topic across every week so far. */
+var compCache = {};
+function paintComp(k){
+  var host = $("#comp"); if(!host) return;
+  Promise.all([
+    fetch("../weekly/current.json", { cache: "no-store" }).then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; }),
+    compCache[k] ? Promise.resolve(compCache[k]) :
+      fetch(API + "/papers?key=" + encodeURIComponent(KEY) + "&block=weekly&days=365")
+        .then(function(r){ return r.json(); }).then(function(d){ return (compCache[k] = (d && d.papers) || []); })
+        .catch(function(){ return []; })
+  ]).then(function(res){
+    if(k !== kid) return;
+    var cur = res[0], papers = (res[1] || []).filter(function(p){ return p.kid === k && p.marks; });
+    var tally = {}, weeks = 0;
+    papers.forEach(function(p){
+      weeks++;
+      (p.marks || []).forEach(function(m){
+        if(!m.sec || m.sec === "Trick" || String(m.want || "") === "") return;
+        var t = tally[m.sec] = tally[m.sec] || [0, 0];
+        t[1]++; if(m.ok === true) t[0]++;
+      });
+    });
+    var rows = Object.keys(tally).sort(function(a, b){ return tally[a][0] / tally[a][1] - tally[b][0] / tally[b][1]; })
+      .map(function(t){
+        var g = tally[t][0], n = tally[t][1], pc = Math.round(100 * g / n);
+        return '<div class="crow"><span>' + esc(t) + '</span><span class="cbar"><i style="width:' + pc + '%"></i></span><span>' + g + '/' + n + '</span></div>';
+      }).join("");
+    host.innerHTML = '<header><span class="nm">Weekly challenge</span>' +
+      (cur ? '<a class="ptag" href="../' + esc(cur.pdf) + '" target="_blank" rel="noopener">&#128424; problems + trick sheet</a>' +
+             '<a class="ptag" href="../' + esc(cur.solutions) + '" target="_blank" rel="noopener">&#128424; solutions</a>' +
+             '<span class="tm">' + esc(cur.title) + ' &middot; ' + esc(cur.focus) + '</span>' : '<span class="tm">no pack yet</span>') +
+      '</header>' +
+      (rows ? '<div class="cprog"><div class="lab">' + esc(k) + '&rsquo;s topics over ' + weeks + ' week' + (weeks === 1 ? "" : "s") + ' &mdash; weakest first</div>' + rows + '</div>'
+            : '<div class="nowork">' + esc(k) + '&rsquo;s results by topic will build up here week by week once her first challenge is marked.</div>');
+  });
+}
 
 /* An ISO time as "4:42 pm" in this computer's own time zone. */
 function clock(iso){

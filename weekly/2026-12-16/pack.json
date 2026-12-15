@@ -1,0 +1,283 @@
+{
+ "week": "2026-12-16",
+ "level": "Grade 4",
+ "focus": "Patterns and logic",
+ "minutes": 60,
+ "notes": "Answers were each worked out twice. The olympiad problems (12-15) are meant to stretch: if she gets 2 of the 4, that is a good week. The frog (13) has a classic trap - ask her what happens on the last day.",
+ "problems": [
+  {
+   "n": 1,
+   "tier": "Warm-up",
+   "topic": "Patterns",
+   "q": "What number comes next?   2, 5, 11, 23, 47, ___",
+   "answer": "95",
+   "steps": [
+    "Look at the jumps: +3, +6, +12, +24. They double each time - so this is not adding the same amount.",
+    "Another way to see it: each number is double the one before, plus 1.  2×2+1=5, 5×2+1=11, 11×2+1=23, 23×2+1=47.",
+    "So next is 47 × 2 + 1 = 95."
+   ],
+   "hint": "What happens to the jumps between the numbers?"
+  },
+  {
+   "n": 2,
+   "tier": "Warm-up",
+   "topic": "Number sense",
+   "q": "Work it out without a long multiplication:   25 × 36",
+   "answer": "900",
+   "steps": [
+    "25 × 4 = 100 is easy, so split 36 into 4 × 9.",
+    "25 × 36 = 25 × 4 × 9 = 100 × 9 = 900."
+   ],
+   "hint": "Can you find a 4 hiding inside 36?"
+  },
+  {
+   "n": 3,
+   "tier": "Warm-up",
+   "topic": "Logic",
+   "q": "Mia is 3 years older than Leo. In 4 years, their ages will add up to 25. How old is Leo now?",
+   "answer": "7",
+   "steps": [
+    "In 4 years each of them is 4 years older, so together they gain 8 years. Today their ages add up to 25 − 8 = 17.",
+    "Mia is Leo + 3, so Leo + Leo + 3 = 17, which means Leo + Leo = 14.",
+    "Leo is 7 (and Mia is 10). Check: in 4 years 11 + 14 = 25. ✓"
+   ],
+   "hint": "How old will they be together now, not in 4 years?"
+  },
+  {
+   "n": 4,
+   "tier": "Warm-up",
+   "topic": "Counting",
+   "q": "How many two-digit numbers have digits that add up to 5?",
+   "answer": "5",
+   "steps": [
+    "List them in order of the tens digit: 14, 23, 32, 41, 50.",
+    "The tens digit can be 1, 2, 3, 4 or 5 (not 0 - then it is not a two-digit number), and each gives exactly one number.",
+    "So there are 5."
+   ],
+   "hint": "Start with tens digit 1 and make a list."
+  },
+  {
+   "n": 5,
+   "tier": "Warm-up",
+   "topic": "Money",
+   "q": "A pencil costs 35 cents. An eraser costs 20 cents more than a pencil. How much do 2 pencils and 1 eraser cost together?",
+   "answer": "$1.25",
+   "steps": [
+    "The eraser costs 35 + 20 = 55 cents.",
+    "Two pencils cost 2 × 35 = 70 cents.",
+    "Total: 70 + 55 = 125 cents = $1.25."
+   ],
+   "hint": "First find the price of the eraser."
+  },
+  {
+   "n": 6,
+   "tier": "Medium",
+   "topic": "Working backwards",
+   "q": "I think of a number. I double it, add 7, then divide by 3. The answer is 9. What was my number?",
+   "answer": "10",
+   "steps": [
+    "Undo the steps in reverse order, starting from 9.",
+    "Undo ÷3: 9 × 3 = 27.  Undo +7: 27 − 7 = 20.  Undo double: 20 ÷ 2 = 10.",
+    "Check: 10 × 2 = 20, + 7 = 27, ÷ 3 = 9. ✓"
+   ],
+   "hint": "Start at the end and walk backwards."
+  },
+  {
+   "n": 7,
+   "tier": "Medium",
+   "topic": "Patterns",
+   "q": "Matchsticks make squares in a row. 1 square uses 4 sticks, 2 squares in a row use 7 sticks, 3 squares use 10 sticks. How many matchsticks are needed for 10 squares in a row?",
+   "answer": "31",
+   "steps": [
+    "Each new square needs only 3 more sticks, because it shares one side with the square before it.",
+    "Start with 4 for the first square, then add 3 for each of the other 9: 4 + 9 × 3 = 31.",
+    "Or: 3 sticks per square plus 1 to close the first one: 3 × 10 + 1 = 31."
+   ],
+   "hint": "How many new sticks does each extra square need?"
+  },
+  {
+   "n": 8,
+   "tier": "Medium",
+   "topic": "Logic",
+   "q": "Anna, Ben and Cara each have one pet: a cat, a dog or a fish. Anna does not have the dog. Ben has the fish. Who has the dog?",
+   "answer": "C",
+   "steps": [
+    "Ben has the fish, so the dog belongs to Anna or Cara.",
+    "Anna does not have the dog, so Cara has the dog (and Anna has the cat).",
+    "Answer: C) Cara."
+   ],
+   "hint": "Make a small table: names down the side, pets across the top.",
+   "choices": [
+    "A) Anna",
+    "B) Ben",
+    "C) Cara",
+    "D) We cannot tell"
+   ]
+  },
+  {
+   "n": 9,
+   "tier": "Medium",
+   "topic": "Number sense",
+   "q": "What is the smallest number bigger than 1 that leaves a remainder of 1 when you divide it by 2, by 3 and by 4?",
+   "answer": "13",
+   "steps": [
+    "If the number leaves 1 left over each time, then the number minus 1 divides exactly by 2, 3 and 4.",
+    "The smallest number that 2, 3 and 4 all go into is 12.",
+    "So the answer is 12 + 1 = 13. Check: 13 ÷ 4 = 3 R1, 13 ÷ 3 = 4 R1, 13 ÷ 2 = 6 R1. ✓"
+   ],
+   "hint": "What can you say about the number minus 1?"
+  },
+  {
+   "n": 10,
+   "tier": "Medium",
+   "topic": "Geometry",
+   "q": "A rectangle has a perimeter of 30 cm. Its length is twice its width. What is its area?",
+   "answer": "50",
+   "steps": [
+    "Half the perimeter is length + width: 30 ÷ 2 = 15 cm.",
+    "Length is two widths, so width + 2 widths = 3 widths = 15, and the width is 5 cm. The length is 10 cm.",
+    "Area = 10 × 5 = 50 square cm. (50 square cm)"
+   ],
+   "hint": "Draw it. Length + width is half of the perimeter."
+  },
+  {
+   "n": 11,
+   "tier": "Medium",
+   "topic": "Counting",
+   "q": "5 friends meet. Each one shakes hands once with every other friend. How many handshakes are there?",
+   "answer": "10",
+   "steps": [
+    "The first friend shakes 4 hands. The second has already shaken with the first, so 3 new ones. Then 2, then 1, then 0.",
+    "4 + 3 + 2 + 1 = 10.",
+    "Draw 5 dots and join every pair with a line: there are 10 lines."
+   ],
+   "hint": "Draw 5 dots and join them."
+  },
+  {
+   "n": 12,
+   "tier": "Olympiad",
+   "topic": "Number sense",
+   "q": "The pages of a book are numbered 1, 2, 3, ... The printer used 39 digits altogether. How many pages does the book have?",
+   "answer": "24",
+   "steps": [
+    "Pages 1 to 9 use 1 digit each: 9 digits.",
+    "That leaves 39 − 9 = 30 digits, and every page from 10 on uses 2 digits, so there are 30 ÷ 2 = 15 more pages.",
+    "Those are pages 10 to 24. The book has 24 pages."
+   ],
+   "hint": "How many digits do pages 1 to 9 use?"
+  },
+  {
+   "n": 13,
+   "tier": "Olympiad",
+   "topic": "Logic",
+   "q": "A frog is at the bottom of a well 10 m deep. Every day it climbs up 3 m, and every night it slips back 2 m. On which day does it reach the top?",
+   "answer": "8",
+   "steps": [
+    "Each full day and night it really climbs 3 − 2 = 1 m. But on the last day it gets out before it can slip back.",
+    "After 7 days and nights it is 7 m up. On day 8 it climbs 3 m: 7 + 3 = 10 m - the top!",
+    "Answer: day 8 (not day 10 - that is the trap)."
+   ],
+   "hint": "Careful: on the last day, does it slip back?"
+  },
+  {
+   "n": 14,
+   "tier": "Olympiad",
+   "topic": "Patterns",
+   "q": "Twenty 3s are multiplied together: 3 × 3 × 3 × ... × 3. What is the ones digit of the answer?",
+   "answer": "A",
+   "steps": [
+    "Watch the ones digit grow: 3, 9, 27 → 7, 81 → 1, 243 → 3, ... It repeats 3, 9, 7, 1 every 4 times.",
+    "20 ÷ 4 = 5 exactly, so twenty 3s land on the end of a block, which is 1.",
+    "Answer: A) 1."
+   ],
+   "hint": "Multiply a few 3s and watch only the last digit.",
+   "choices": [
+    "A) 1",
+    "B) 3",
+    "C) 7",
+    "D) 9"
+   ]
+  },
+  {
+   "n": 15,
+   "tier": "Olympiad",
+   "topic": "Logic",
+   "q": "Tom has twice as many marbles as Sam. If Tom gives Sam 6 marbles, they will have the same number. How many marbles do they have altogether?",
+   "answer": "36",
+   "steps": [
+    "When Tom gives 6 away and Sam gets 6, the gap between them shrinks by 12. They end up equal, so Tom had 12 more than Sam to start.",
+    "Tom has twice Sam's marbles, so the extra 12 is exactly one Sam: Sam has 12 and Tom has 24.",
+    "Altogether 12 + 24 = 36. Check: 24 − 6 = 18 and 12 + 6 = 18. ✓"
+   ],
+   "hint": "By how much does the gap between them change?"
+  }
+ ],
+ "trick": {
+  "name": "Multiply any two-digit number by 11 in your head",
+  "idea": "Split the two digits apart and put their **sum** in the middle.\n23 × 11 → 2 _ 3 → 2 (2+3) 3 = **253**",
+  "why": "23 × 11 is 23 × 10 + 23 = 230 + 23. Adding them, the tens digit of 230 and the 2 of 23 line up and add - that is the middle digit.",
+  "examples": [
+   {
+    "q": "23 × 11",
+    "steps": [
+     "Split: 2 _ 3",
+     "Middle: 2 + 3 = 5",
+     "Answer: 253"
+    ],
+    "answer": "253"
+   },
+   {
+    "q": "47 × 11",
+    "steps": [
+     "Split: 4 _ 7",
+     "Middle: 4 + 7 = 11 - two digits!",
+     "Write the 1 in the middle and carry 1 to the front: 4 + 1 = 5",
+     "Answer: 517"
+    ],
+    "answer": "517"
+   }
+  ],
+  "practice": [
+   {
+    "q": "32 × 11",
+    "answer": "352"
+   },
+   {
+    "q": "45 × 11",
+    "answer": "495"
+   },
+   {
+    "q": "61 × 11",
+    "answer": "671"
+   },
+   {
+    "q": "18 × 11",
+    "answer": "198"
+   },
+   {
+    "q": "54 × 11",
+    "answer": "594"
+   },
+   {
+    "q": "72 × 11",
+    "answer": "792"
+   },
+   {
+    "q": "39 × 11",
+    "answer": "429"
+   },
+   {
+    "q": "86 × 11",
+    "answer": "946"
+   },
+   {
+    "q": "28 × 11",
+    "answer": "308"
+   },
+   {
+    "q": "99 × 11",
+    "answer": "1089"
+   }
+  ]
+ }
+}

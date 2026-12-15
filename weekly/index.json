@@ -1,0 +1,18 @@
+[
+ {
+  "week": "2026-12-16",
+  "focus": "Patterns and logic",
+  "trick": "Multiply any two-digit number by 11 in your head",
+  "topics": [
+   "Patterns",
+   "Number sense",
+   "Logic",
+   "Counting",
+   "Money",
+   "Working backwards",
+   "Geometry"
+  ],
+  "pdf": "weekly/2026-12-16/problems.pdf",
+  "solutions": "weekly/2026-12-16/solutions.pdf"
+ }
+]

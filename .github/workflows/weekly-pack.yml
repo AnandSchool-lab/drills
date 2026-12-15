@@ -1,0 +1,51 @@
+# Turn a week's pack.json (written by the Wednesday routine, WEEKLY.md) into
+# the two PDFs Dad prints - problems + trick sheet, and solutions - and
+# publish the files the kids' app and the parent page read.
+
+name: Weekly pack
+
+on:
+  push:
+    paths:
+      - "weekly/*/pack.json"
+  workflow_dispatch:
+    inputs:
+      week:
+        description: "Week to build (YYYY-MM-DD). Blank means the newest."
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-pack
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build pages and PDFs
+        env:
+          WEEK: ${{ github.event.inputs.week }}
+        run: |
+          W="${WEEK:-$(ls -d weekly/????-??-??/ | sort | tail -1 | xargs basename)}"
+          node weekly/build.mjs "$W"
+          for f in problems solutions; do
+            google-chrome --headless=new --disable-gpu --no-sandbox --no-pdf-header-footer \
+              --print-to-pdf="$PWD/weekly/$W/$f.pdf" "file://$PWD/weekly/$W/$f.html"
+          done
+          ls -la "weekly/$W"
+          echo "W=$W" >> "$GITHUB_ENV"
+
+      - name: Commit them
+        run: |
+          git config user.name  "Daily Drills"
+          git config user.email "noreply@anthropic.com"
+          git add weekly
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -m "Weekly pack $W - PDFs"
+          git pull --rebase
+          git push

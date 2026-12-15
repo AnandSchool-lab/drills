@@ -8,7 +8,7 @@
 
 /* ---------- configuration you may want to change ---------- */
 var START_DATE = "2026-10-27";   // Monday the programme begins. Week 1 starts here.
-var APP_VERSION = "36";          // shown on the home screen; keep in step with CACHE in sw.js
+var APP_VERSION = "37";          // shown on the home screen; keep in step with CACHE in sw.js
 
 /* Google Apps Script web-app URL. Blank = results stay on the iPad only.
    Paste the /exec URL from Deploy → New deployment → Web app. */
@@ -1067,6 +1067,7 @@ function screenDay(){
          Claude reads it, tells Dad how she did, and writes tomorrow's
          practice from what she found hard. */
       paperUpload("&#128218; School uploads", "Back from school? Take a photo of each page of today&rsquo;s school work or homework, then press Submit. Dad sees them, and tomorrow&rsquo;s practice is built from them.", "school") +
+      '<div id="weeklyHost"></div>' +
       '<div class="blocks">' + blockCard("recap") + blockCard("math") + blockCard("think") + blockCard("eng") + '</div>' +
       '<div class="foot"><button class="ghost" id="report">Progress report</button>' +
       '<button class="ghost" id="parent">For parents</button></div>' +
@@ -1079,6 +1080,7 @@ function screenDay(){
   $("#parent").addEventListener("click", screenParent);
   loadFeedback();
   wirePaper("school", []);
+  loadWeekly();
   /* paper days are marked on the server: fetch her misses so the Recap
      card knows about them, then redraw that one card */
   function redrawRecap(){
@@ -1935,8 +1937,8 @@ function paperHow(word, headings){
     '<li>Show your working. If you don\'t know one, write <b>don\'t know</b>.</li></ol></section>';
 }
 
-function paperUpload(title, note, extraClass){
-  return '<section class="card pup' + (extraClass ? " " + extraClass : "") + '" id="pup"><div class="chead"><h2>' + (title || "&#128247; Send your pages to Dad") + '</h2></div>' +
+function paperUpload(title, note, extraClass, id){
+  return '<section class="card pup' + (extraClass ? " " + extraClass : "") + '" id="' + (id || "pup") + '"><div class="chead"><h2>' + (title || "&#128247; Send your pages to Dad") + '</h2></div>' +
     '<p class="note">' + (note || "Take a photo of each page &mdash; add as many as you need &mdash; then press Submit.") + '</p>' +
     '<label class="addpage">&#128247; Add a page<input type="file" accept="image/*" multiple hidden></label>' +
     '<div class="ppages"></div>' +
@@ -1975,8 +1977,8 @@ function withRetry(fn, tries){
   });
 }
 
-function wirePaper(block, sheet){
-  var box = $("#pup"); if(!box) return;
+function wirePaper(block, sheet, id){
+  var box = document.getElementById(id || "pup"); if(!box) return;
   var kid = who(), day = todayKey(), key = "paper:" + kid + ":" + day + ":" + block;
   var list = box.querySelector(".ppages"), btn = box.querySelector(".psubmit"), msg = box.querySelector(".pmsg");
   var input = box.querySelector("input[type=file]");
@@ -2156,6 +2158,36 @@ function paperEnglish(){
 }
 
 var practiceCount = {};   /* "kid|date" -> how many school practice questions */
+/* ---------- WEEKLY CHALLENGE (v37) ----------
+   Dad prints the week's competition pack (emailed to him on Wednesday).
+   From that Wednesday to the next Tuesday her day screen shows this card:
+   the problems, in case the printout is not to hand, and an upload box.
+   The answer key stays in weekly/<week>/pack.json; the marking routine
+   reads it there, so the app never holds the answers. */
+function loadWeekly(){
+  var host = document.getElementById("weeklyHost");
+  if(!host) return;
+  fetch("weekly/current.json", { cache: "no-store" })
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(w){
+      if(!w || !w.week || !w.problems) return;
+      var day = todayKey(), start = w.week;
+      var end = (function(){ var d = dateFromKey(start); d.setDate(d.getDate() + 6);
+        return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); })();
+      if(day < start || day > end) return;
+      var sheet = w.problems.map(function(p){ return { sec: p.topic || "Weekly", n: p.n, q: p.q, want: "", week: w.week }; });
+      host.innerHTML = paperUpload("&#127942; Weekly challenge",
+        "This week&rsquo;s competition problems: <b>" + esc(w.focus || "") + "</b>, plus the trick of the week. Do them on Dad&rsquo;s printout, number every answer 1&ndash;15, then photograph every page (the trick sheet too) and press Submit.",
+        "weekly", "pupw") ;
+      var box = document.getElementById("pupw");
+      var list = '<details class="wprobs"><summary>See the 15 problems</summary><ol>' + w.problems.map(function(p){
+        return '<li>' + esc(p.q) + (p.choices ? '<div class="popts">' + p.choices.map(function(c){ return '<span>' + esc(c) + '</span>'; }).join("") + '</div>' : '') + '</li>';
+      }).join("") + '</ol></details>';
+      box.querySelector(".note").insertAdjacentHTML("afterend", list);
+      wirePaper("weekly", sheet, "pupw");
+    }).catch(function(){});
+}
+
 function fetchPractice(done){
   if(!apiUrl() || !who()){ done([]); return; }
   var fin = false, t = setTimeout(function(){ if(!fin){ fin = true; done([]); } }, 3500);

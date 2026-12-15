@@ -1,0 +1,111 @@
+{
+ "week": "2026-12-16",
+ "title": "Week of December 16, 2026",
+ "focus": "Patterns and logic",
+ "minutes": 60,
+ "problems": [
+  {
+   "n": 1,
+   "topic": "Patterns",
+   "q": "What number comes next?   2, 5, 11, 23, 47, ___",
+   "choices": null
+  },
+  {
+   "n": 2,
+   "topic": "Number sense",
+   "q": "Work it out without a long multiplication:   25 × 36",
+   "choices": null
+  },
+  {
+   "n": 3,
+   "topic": "Logic",
+   "q": "Mia is 3 years older than Leo. In 4 years, their ages will add up to 25. How old is Leo now?",
+   "choices": null
+  },
+  {
+   "n": 4,
+   "topic": "Counting",
+   "q": "How many two-digit numbers have digits that add up to 5?",
+   "choices": null
+  },
+  {
+   "n": 5,
+   "topic": "Money",
+   "q": "A pencil costs 35 cents. An eraser costs 20 cents more than a pencil. How much do 2 pencils and 1 eraser cost together?",
+   "choices": null
+  },
+  {
+   "n": 6,
+   "topic": "Working backwards",
+   "q": "I think of a number. I double it, add 7, then divide by 3. The answer is 9. What was my number?",
+   "choices": null
+  },
+  {
+   "n": 7,
+   "topic": "Patterns",
+   "q": "Matchsticks make squares in a row. 1 square uses 4 sticks, 2 squares in a row use 7 sticks, 3 squares use 10 sticks. How many matchsticks are needed for 10 squares in a row?",
+   "choices": null
+  },
+  {
+   "n": 8,
+   "topic": "Logic",
+   "q": "Anna, Ben and Cara each have one pet: a cat, a dog or a fish. Anna does not have the dog. Ben has the fish. Who has the dog?",
+   "choices": [
+    "A) Anna",
+    "B) Ben",
+    "C) Cara",
+    "D) We cannot tell"
+   ]
+  },
+  {
+   "n": 9,
+   "topic": "Number sense",
+   "q": "What is the smallest number bigger than 1 that leaves a remainder of 1 when you divide it by 2, by 3 and by 4?",
+   "choices": null
+  },
+  {
+   "n": 10,
+   "topic": "Geometry",
+   "q": "A rectangle has a perimeter of 30 cm. Its length is twice its width. What is its area?",
+   "choices": null
+  },
+  {
+   "n": 11,
+   "topic": "Counting",
+   "q": "5 friends meet. Each one shakes hands once with every other friend. How many handshakes are there?",
+   "choices": null
+  },
+  {
+   "n": 12,
+   "topic": "Number sense",
+   "q": "The pages of a book are numbered 1, 2, 3, ... The printer used 39 digits altogether. How many pages does the book have?",
+   "choices": null
+  },
+  {
+   "n": 13,
+   "topic": "Logic",
+   "q": "A frog is at the bottom of a well 10 m deep. Every day it climbs up 3 m, and every night it slips back 2 m. On which day does it reach the top?",
+   "choices": null
+  },
+  {
+   "n": 14,
+   "topic": "Patterns",
+   "q": "Twenty 3s are multiplied together: 3 × 3 × 3 × ... × 3. What is the ones digit of the answer?",
+   "choices": [
+    "A) 1",
+    "B) 3",
+    "C) 7",
+    "D) 9"
+   ]
+  },
+  {
+   "n": 15,
+   "topic": "Logic",
+   "q": "Tom has twice as many marbles as Sam. If Tom gives Sam 6 marbles, they will have the same number. How many marbles do they have altogether?",
+   "choices": null
+  }
+ ],
+ "trick": "Multiply any two-digit number by 11 in your head",
+ "pdf": "weekly/2026-12-16/problems.pdf",
+ "solutions": "weekly/2026-12-16/solutions.pdf"
+}

@@ -324,10 +324,14 @@ async function postSubmit(body, env) {
 async function getPapers(url, env) {
   await paperTable(env);
   const state = url.searchParams.get("state");
+  /* block + days: the parent page's progress tally for the weekly challenge */
+  const block = url.searchParams.get("block");
+  const days = Math.min(400, Math.max(1, parseInt(url.searchParams.get("days") || "14", 10) || 14));
   const rows = await env.DB.prepare(
     state ? `SELECT * FROM paper WHERE state = ?1 ORDER BY submitted LIMIT 40`
+    : isBlock(block) ? `SELECT * FROM paper WHERE block = ?1 AND date >= date('now', ?2) ORDER BY date DESC LIMIT 200`
           : `SELECT * FROM paper WHERE date >= date('now', '-14 day') ORDER BY submitted DESC LIMIT 80`
-  ).bind(...(state ? [state] : [])).all();
+  ).bind(...(state ? [state] : isBlock(block) ? [block, "-" + days + " day"] : [])).all();
   const p = (v) => { try { return v ? JSON.parse(v) : null; } catch { return null; } };
   return { ok: true, papers: (rows.results || []).map((r) => ({ ...r, sheet: p(r.sheet), marks: p(r.marks) })) };
 }

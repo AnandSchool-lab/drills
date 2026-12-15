@@ -56,6 +56,28 @@ answer (writing, vocabulary sentences, the reading open question).
 6. Only add or change `marks.json` (and `school.json`, below) files. Commit as `Marks <date> <Kid> <block>`
    and push to `main`. Pushing is what sends the marks to the parent page.
 
+## Weekly challenge (`paper-<Kid>-weekly/`)
+
+The printed competition pack. Each `sheet` item carries `week`; the answer
+key is **not** in `sheet.json` (`want` is empty there) but in
+`weekly/<week>/pack.json`: `problems[n-1].answer`, its `steps`, `topic` and
+`tier`, plus `trick.practice` (10 questions with answers).
+
+- Units and words around a right number don't matter: "50 sq cm" and
+  "day 8" are right for `50` and `8`.
+- Mark the 15 problems in order. In `marks.json` set `sec` to the problem's
+  `topic`, `n` to its number, `q` to the question, and **fill `want`** from
+  `pack.json` (so the score counts). For choice questions she may write the
+  letter or the option itself - either is right.
+- Add the trick sheet as 10 more entries, `sec: "Trick"`, `n` 1-10, `q` and
+  `want` from `trick.practice`.
+- `note` for a wrong one: where her working left the method in `steps`
+  ("counted the days as 10 ÷ 1, missed that the last climb has no
+  slip"). The approach matters more than the answer here.
+- `notes` for Dad: score by tier (warm-up / medium / olympiad), which
+  strategies she used (drew a picture, made a list, tried small numbers,
+  guessed), and the one idea from this week to go over together.
+
 ## School pages (`paper-<Kid>-school/`)
 
 These are photos of her **school** work or homework for that date - not

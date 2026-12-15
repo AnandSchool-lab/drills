@@ -106,9 +106,22 @@ a summary and progress note for him (shown first on the parent page, with
 a page-by-page viewer) and 4-8 practice questions, which `GET /practice`
 puts at the top of the next day's Recap as "From school".
 
+**Weekly competition pack (v37).** Every Wednesday a cloud routine follows
+`WEEKLY.md`: writes `weekly/<week>/pack.json` (15 Kangaroo/MOEMS-style
+problems in three tiers + a trick of the week, every answer checked by
+code), `weekly-pack.yml` builds it with `weekly/build.mjs` and prints
+problems.pdf and solutions.pdf with headless Chrome, and the routine emails
+the two links to him (Gmail connector). From that Wednesday to the next
+Tuesday the kids' day screen shows a "Weekly challenge" card (problems from
+`weekly/current.json`, which has no answers) with its own upload; block
+`weekly` goes through the paper route and MARKING.md takes the key from
+pack.json. The parent page shows print links and a per-topic tally across
+weeks (`GET /papers?block=weekly&days=365`). Answers in pack.json are bare
+values, no units.
+
 **Bumping the version is a three-line ritual.** `APP_VERSION` in `app.js`,
 `CACHE` in `sw.js`, and the file list in `app.js` (~line 2116) that the Update
-button fetches. Currently 36 / `drills-v36`. A new file that is not in that list
+button fetches. Currently 37 / `drills-v37`. A new file that is not in that list
 never reaches the iPads — `ink.js` was missing once and the handwriting fixes
 silently did not ship.
 
