@@ -1,5 +1,23 @@
 [
  {
+  "week": "2026-12-23",
+  "focus": "Fractions and place value",
+  "trick": "Multiply by 5 by halving",
+  "topics": [
+   "Fractions",
+   "Place value",
+   "Patterns",
+   "Money and time",
+   "Counting",
+   "Digits",
+   "Word problems",
+   "Geometry and measurement",
+   "Logic"
+  ],
+  "pdf": "weekly/2026-12-23/problems.pdf",
+  "solutions": "weekly/2026-12-23/solutions.pdf"
+ },
+ {
   "week": "2026-12-16",
   "focus": "Patterns and logic",
   "trick": "Multiply any two-digit number by 11 in your head",
