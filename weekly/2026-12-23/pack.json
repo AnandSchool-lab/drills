@@ -1,0 +1,295 @@
+{
+ "week": "2026-12-23",
+ "level": "Grade 4",
+ "focus": "Fractions and place value",
+ "minutes": 60,
+ "notes": "Answers were each computed by script. No marks from last week exist yet. Problem 7 (largest digits) and 15 are traps for quick answers; ask her to say why a bigger first digit is impossible. Olympiad 12 hides the double-counted 11.",
+ "problems": [
+  {
+   "n": 1,
+   "tier": "Warm-up",
+   "topic": "Fractions",
+   "q": "What is 3/4 of 28?",
+   "answer": "21",
+   "steps": [
+    "Find 1/4 first: 28 ÷ 4 = 7.",
+    "3/4 is three of those: 3 × 7 = 21.",
+    "Check: 21 + 7 = 28, so 1/4 is left over. ✓"
+   ],
+   "hint": "How much is one quarter of 28?"
+  },
+  {
+   "n": 2,
+   "tier": "Warm-up",
+   "topic": "Place value",
+   "q": "Write this as one number: 5000 + 60 + 300 + 8",
+   "answer": "5368",
+   "steps": [
+    "Thousands: 5. Hundreds: 3. Tens: 6. Ones: 8.",
+    "Put the digits in order: 5, 3, 6, 8.",
+    "The number is 5368. Check: no tens or ones missing - every place has a digit. ✓"
+   ],
+   "hint": "Which place does each part go in: thousands, hundreds, tens, ones?"
+  },
+  {
+   "n": 3,
+   "tier": "Warm-up",
+   "topic": "Patterns",
+   "q": "What number comes next?   1, 4, 9, 16, 25, ___",
+   "choices": [
+    "A) 30",
+    "B) 34",
+    "C) 36",
+    "D) 49"
+   ],
+   "answer": "C",
+   "steps": [
+    "Look at the jumps: +3, +5, +7, +9.",
+    "The jumps grow by 2 each time, so the next jump is +11.",
+    "25 + 11 = 36. (These are square numbers: 6 × 6 = 36.) ✓"
+   ],
+   "hint": "What is 1×1, 2×2, 3×3 ...?"
+  },
+  {
+   "n": 4,
+   "tier": "Warm-up",
+   "topic": "Money and time",
+   "q": "A train leaves at 3:45 pm. The trip takes 2 hours 50 minutes. When does it arrive?",
+   "choices": [
+    "A) 6:25 pm",
+    "B) 6:35 pm",
+    "C) 6:45 pm",
+    "D) 5:95 pm"
+   ],
+   "answer": "B",
+   "steps": [
+    "Add the 2 hours first: 3:45 pm + 2 h = 5:45 pm.",
+    "Add 50 minutes: 5:45 + 15 min = 6:00, then 35 more minutes = 6:35.",
+    "The train arrives at 6:35 pm. ✓"
+   ],
+   "hint": "Add the hours first, then count the minutes up to the next hour."
+  },
+  {
+   "n": 5,
+   "tier": "Warm-up",
+   "topic": "Counting",
+   "q": "How many different 3-digit numbers can you make using the digits 1, 2 and 3, each used exactly once?",
+   "answer": "6",
+   "steps": [
+    "List them in order: 123, 132, 213, 231, 312, 321.",
+    "Count: 6.",
+    "Check: 3 choices for the first digit × 2 for the second × 1 for the last = 6. ✓"
+   ],
+   "hint": "Start with 1 in front. How many ways to arrange the other two?"
+  },
+  {
+   "n": 6,
+   "tier": "Medium",
+   "topic": "Fractions",
+   "q": "A pizza is cut into 12 equal slices. Sam eats 1/4 of the pizza and Ria eats 1/3 of the pizza. How many slices are left?",
+   "answer": "5",
+   "steps": [
+    "1/4 of 12 slices = 3 slices (Sam).",
+    "1/3 of 12 slices = 4 slices (Ria).",
+    "They ate 3 + 4 = 7 slices, so 12 − 7 = 5 slices are left. ✓"
+   ],
+   "hint": "Turn each fraction into a number of slices first."
+  },
+  {
+   "n": 7,
+   "tier": "Medium",
+   "topic": "Digits",
+   "q": "What is the largest 4-digit number whose digits are all different and add up to 10?",
+   "answer": "7210",
+   "steps": [
+    "A big number needs a big first digit. Try 9: the other three different digits would need to add to 1, which is not possible (0 + 1 + 2 = 3 at least).",
+    "Try 8: the others need to add to 2 - still less than 3, not possible. Try 7: the others add to 3 = 0 + 1 + 2. Yes!",
+    "Put the rest in the biggest order: 7, 2, 1, 0 → 7210. Check: 7 + 2 + 1 + 0 = 10 and all different. ✓"
+   ],
+   "hint": "What is the smallest sum three different digits can make?"
+  },
+  {
+   "n": 8,
+   "tier": "Medium",
+   "topic": "Word problems",
+   "q": "A notebook costs $3 more than a pen. 2 notebooks and 3 pens cost $31 altogether. How many dollars does one notebook cost?",
+   "answer": "8",
+   "steps": [
+    "2 notebooks cost the same as 2 pens plus 2 × $3 = $6 extra.",
+    "So 5 pens plus $6 extra = $31, which means 5 pens = $25, and one pen = $5.",
+    "A notebook is $3 more: $5 + $3 = $8. Check: 2 × 8 + 3 × 5 = 16 + 15 = 31. ✓"
+   ],
+   "hint": "What if every notebook were swapped for a pen? How much cheaper would the bill be?"
+  },
+  {
+   "n": 9,
+   "tier": "Medium",
+   "topic": "Geometry and measurement",
+   "q": "A square has sides of 6 cm. A small 2 cm by 2 cm square is cut out of one corner. What is the perimeter of the new shape in cm?",
+   "choices": [
+    "A) 20",
+    "B) 22",
+    "C) 24",
+    "D) 28"
+   ],
+   "answer": "C",
+   "steps": [
+    "Walk around the new shape. The two cut edges (2 cm each) replace the two edges of the corner that were cut off.",
+    "The two edges that were removed along the outside are 2 cm + 2 cm, and the two new inside edges are 2 cm + 2 cm - exactly the same length.",
+    "So the perimeter does not change: 4 × 6 = 24 cm. ✓"
+   ],
+   "hint": "Is the new edge longer or shorter than the edge it replaced?"
+  },
+  {
+   "n": 10,
+   "tier": "Medium",
+   "topic": "Logic",
+   "q": "Five numbers in a row (like 7, 8, 9, 10, 11) add up to 65. What is the largest of the five?",
+   "answer": "15",
+   "steps": [
+    "The middle number of five in a row is the average: 65 ÷ 5 = 13.",
+    "The numbers are 11, 12, 13, 14, 15.",
+    "The largest is 15. Check: 11 + 12 + 13 + 14 + 15 = 65. ✓"
+   ],
+   "hint": "What number is exactly in the middle?"
+  },
+  {
+   "n": 11,
+   "tier": "Medium",
+   "topic": "Fractions",
+   "q": "Which fraction is the biggest?",
+   "choices": [
+    "A) 5/8",
+    "B) 2/3",
+    "C) 3/5",
+    "D) 7/12"
+   ],
+   "answer": "B",
+   "steps": [
+    "Use a common bottom number. 120 works for all four (8, 3, 5 and 12 all divide 120).",
+    "5/8 = 75/120, 2/3 = 80/120, 3/5 = 72/120, 7/12 = 70/120.",
+    "The biggest top number is 80, so 2/3 is the biggest. ✓"
+   ],
+   "hint": "Can you rewrite them all with the same bottom number?"
+  },
+  {
+   "n": 12,
+   "tier": "Olympiad",
+   "topic": "Place value",
+   "q": "Sam writes down all the whole numbers from 1 to 50. How many times does he write the digit 1?",
+   "answer": "15",
+   "steps": [
+    "Count the 1s in the ones place: 1, 11, 21, 31, 41 → 5 times.",
+    "Count the 1s in the tens place: 10 to 19 → 10 times.",
+    "Add: 5 + 10 = 15. (The number 11 counts twice, once in each place.) ✓"
+   ],
+   "hint": "Count 1s in the ones place and in the tens place separately."
+  },
+  {
+   "n": 13,
+   "tier": "Olympiad",
+   "topic": "Fractions",
+   "q": "A tank is 2/5 full. After 18 litres are poured in, it is 7/10 full. How many litres does the full tank hold?",
+   "answer": "60",
+   "steps": [
+    "Write 2/5 as 4/10. The tank went from 4/10 to 7/10 full.",
+    "That is 3/10 of the tank, and it equals 18 litres. So 1/10 is 6 litres.",
+    "The full tank is 10 × 6 = 60 litres. Check: 2/5 of 60 = 24, and 24 + 18 = 42 = 7/10 of 60. ✓"
+   ],
+   "hint": "What fraction of the tank did the 18 litres fill?"
+  },
+  {
+   "n": 14,
+   "tier": "Olympiad",
+   "topic": "Counting",
+   "q": "A big rectangle is made of a grid of small squares, 3 squares wide and 2 squares tall. How many rectangles of any size (squares count too) can you find?",
+   "answer": "18",
+   "steps": [
+    "A rectangle is chosen by two vertical lines and two horizontal lines. The grid has 4 vertical lines and 3 horizontal lines.",
+    "Ways to pick 2 of the 4 vertical lines: 6. Ways to pick 2 of the 3 horizontal lines: 3.",
+    "6 × 3 = 18 rectangles. Check by sizes: 1×1: 6, 2×1: 4, 3×1: 2, 1×2: 3, 2×2: 2, 3×2: 1 → 18. ✓"
+   ],
+   "hint": "Count the rectangles by their size: 1 by 1, 2 by 1, and so on."
+  },
+  {
+   "n": 15,
+   "tier": "Olympiad",
+   "topic": "Digits",
+   "q": "What is the smallest whole number whose digits multiply to 72?",
+   "answer": "89",
+   "steps": [
+    "Fewer digits means a smaller number, so try 2 digits first. Which two digits multiply to 72? 8 × 9 = 72 (no other pair works).",
+    "Put the smaller digit first: 89.",
+    "No 1-digit number works, and 89 has the fewest digits. Check: 8 × 9 = 72. ✓"
+   ],
+   "hint": "Which two digits multiply to 72?"
+  }
+ ],
+ "trick": {
+  "name": "Multiply by 5 by halving",
+  "idea": "**Halve the number, then multiply by 10.**\n36 × 5 → half of 36 is 18 → 18 × 10 = **180**",
+  "why": "5 is half of 10. So × 5 is the same as × 10 ÷ 2. Halving first makes the sum small and easy, and × 10 just adds a zero.",
+  "examples": [
+   {
+    "q": "36 × 5",
+    "steps": [
+     "Halve the number: 36 ÷ 2 = 18",
+     "Put a zero after it: 180",
+     "Answer: 180"
+    ],
+    "answer": "180"
+   },
+   {
+    "q": "47 × 5",
+    "steps": [
+     "Halve 47: 23 and a half, which is 23.5",
+     "Times 10 means move the point: 235",
+     "Answer: 235"
+    ],
+    "answer": "235"
+   }
+  ],
+  "practice": [
+   {
+    "q": "24 × 5",
+    "answer": "120"
+   },
+   {
+    "q": "18 × 5",
+    "answer": "90"
+   },
+   {
+    "q": "62 × 5",
+    "answer": "310"
+   },
+   {
+    "q": "46 × 5",
+    "answer": "230"
+   },
+   {
+    "q": "84 × 5",
+    "answer": "420"
+   },
+   {
+    "q": "35 × 5",
+    "answer": "175"
+   },
+   {
+    "q": "58 × 5",
+    "answer": "290"
+   },
+   {
+    "q": "76 × 5",
+    "answer": "380"
+   },
+   {
+    "q": "29 × 5",
+    "answer": "145"
+   },
+   {
+    "q": "90 × 5",
+    "answer": "450"
+   }
+  ]
+ }
+}
