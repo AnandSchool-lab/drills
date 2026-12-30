@@ -1,121 +1,121 @@
 {
- "week": "2026-12-23",
- "title": "Week of December 23, 2026",
- "focus": "Fractions and place value",
+ "week": "2026-12-30",
+ "title": "Week of December 30, 2026",
+ "focus": "Working backwards and geometry",
  "minutes": 60,
  "problems": [
   {
    "n": 1,
-   "topic": "Fractions",
-   "q": "What is 3/4 of 28?",
+   "topic": "Patterns",
+   "q": "What number comes next?   2, 5, 11, 23, ___",
    "choices": null
   },
   {
    "n": 2,
-   "topic": "Place value",
-   "q": "Write this as one number: 5000 + 60 + 300 + 8",
+   "topic": "Working backwards",
+   "q": "I think of a number and add 7. Then I multiply the result by 3 and get 36. What was my number?",
    "choices": null
   },
   {
    "n": 3,
-   "topic": "Patterns",
-   "q": "What number comes next?   1, 4, 9, 16, 25, ___",
+   "topic": "Geometry and measurement",
+   "q": "A rectangle is 9 cm long and 4 cm wide. What is the distance all the way around it (its perimeter) in cm?",
    "choices": [
-    "A) 30",
-    "B) 34",
+    "A) 13",
+    "B) 26",
     "C) 36",
-    "D) 49"
+    "D) 22"
    ]
   },
   {
    "n": 4,
    "topic": "Money and time",
-   "q": "A train leaves at 3:45 pm. The trip takes 2 hours 50 minutes. When does it arrive?",
-   "choices": [
-    "A) 6:25 pm",
-    "B) 6:35 pm",
-    "C) 6:45 pm",
-    "D) 5:95 pm"
-   ]
-  },
-  {
-   "n": 5,
-   "topic": "Counting",
-   "q": "How many different 3-digit numbers can you make using the digits 1, 2 and 3, each used exactly once?",
+   "q": "Three sandwiches cost $4 each. You pay with a $20 bill. How many dollars do you get back?",
    "choices": null
   },
   {
+   "n": 5,
+   "topic": "Logic",
+   "q": "Ann is taller than Ben. Ben is taller than Cal. Dev is shorter than Cal. Who is the second tallest?",
+   "choices": [
+    "A) Ann",
+    "B) Ben",
+    "C) Cal",
+    "D) Dev"
+   ]
+  },
+  {
    "n": 6,
-   "topic": "Fractions",
-   "q": "A pizza is cut into 12 equal slices. Sam eats 1/4 of the pizza and Ria eats 1/3 of the pizza. How many slices are left?",
+   "topic": "Working backwards",
+   "q": "Mia gave half of her stickers to her sister. Then she bought 6 more stickers and now has 14. How many stickers did she start with?",
    "choices": null
   },
   {
    "n": 7,
-   "topic": "Digits",
-   "q": "What is the largest 4-digit number whose digits are all different and add up to 10?",
+   "topic": "Geometry and measurement",
+   "q": "A rectangle has an area of 48 square cm. One side is 8 cm long. What is its perimeter in cm?",
    "choices": null
   },
   {
    "n": 8,
-   "topic": "Word problems",
-   "q": "A notebook costs $3 more than a pen. 2 notebooks and 3 pens cost $31 altogether. How many dollars does one notebook cost?",
-   "choices": null
-  },
-  {
-   "n": 9,
-   "topic": "Geometry and measurement",
-   "q": "A square has sides of 6 cm. A small 2 cm by 2 cm square is cut out of one corner. What is the perimeter of the new shape in cm?",
+   "topic": "Counting",
+   "q": "6 friends each give a high-five to every other friend exactly once. How many high-fives happen?",
    "choices": [
-    "A) 20",
-    "B) 22",
-    "C) 24",
-    "D) 28"
+    "A) 12",
+    "B) 15",
+    "C) 30",
+    "D) 36"
    ]
   },
   {
+   "n": 9,
+   "topic": "Number sense",
+   "q": "The sum of three consecutive whole numbers is 72. What is the largest of them?",
+   "choices": null
+  },
+  {
    "n": 10,
-   "topic": "Logic",
-   "q": "Five numbers in a row (like 7, 8, 9, 10, 11) add up to 65. What is the largest of the five?",
+   "topic": "Money and time",
+   "q": "School starts at 8:50 am. The first lesson lasts 1 hour 25 minutes, then there is a 15 minute break, then a 50 minute lesson. At what time does that second lesson end?",
    "choices": null
   },
   {
    "n": 11,
-   "topic": "Fractions",
-   "q": "Which fraction is the biggest?",
-   "choices": [
-    "A) 5/8",
-    "B) 2/3",
-    "C) 3/5",
-    "D) 7/12"
-   ]
+   "topic": "Word problems with a twist",
+   "q": "A farm has ducks (2 legs) and rabbits (4 legs). There are 20 heads and 56 legs altogether. How many rabbits are there?",
+   "choices": null
   },
   {
    "n": 12,
-   "topic": "Place value",
-   "q": "Sam writes down all the whole numbers from 1 to 50. How many times does he write the digit 1?",
+   "topic": "Working backwards",
+   "q": "Tom has 3 times as many marbles as Jo. Tom gives 12 marbles to Jo and now they have the same number. How many marbles do they have altogether?",
    "choices": null
   },
   {
    "n": 13,
-   "topic": "Fractions",
-   "q": "A tank is 2/5 full. After 18 litres are poured in, it is 7/10 full. How many litres does the full tank hold?",
+   "topic": "Digits",
+   "q": "How many 2-digit numbers have digits that add up to 9?",
    "choices": null
   },
   {
    "n": 14,
-   "topic": "Counting",
-   "q": "A big rectangle is made of a grid of small squares, 3 squares wide and 2 squares tall. How many rectangles of any size (squares count too) can you find?",
-   "choices": null
+   "topic": "Geometry and measurement",
+   "q": "How many squares of any size can you find in a 4 × 4 grid of small squares?",
+   "choices": [
+    "A) 16",
+    "B) 20",
+    "C) 30",
+    "D) 36"
+   ]
   },
   {
    "n": 15,
-   "topic": "Digits",
-   "q": "What is the smallest whole number whose digits multiply to 72?",
+   "topic": "Counting",
+   "q": "A book has 60 pages numbered 1 to 60. How many digits are printed to number all the pages?",
    "choices": null
   }
  ],
- "trick": "Multiply by 5 by halving",
- "pdf": "weekly/2026-12-23/problems.pdf",
- "solutions": "weekly/2026-12-23/solutions.pdf"
+ "trick": "Multiply by 9 with a ten-minus-one",
+ "pdf": "weekly/2026-12-30/problems.pdf",
+ "solutions": "weekly/2026-12-30/solutions.pdf"
 }

@@ -1,5 +1,23 @@
 [
  {
+  "week": "2026-12-30",
+  "focus": "Working backwards and geometry",
+  "trick": "Multiply by 9 with a ten-minus-one",
+  "topics": [
+   "Patterns",
+   "Working backwards",
+   "Geometry and measurement",
+   "Money and time",
+   "Logic",
+   "Counting",
+   "Number sense",
+   "Word problems with a twist",
+   "Digits"
+  ],
+  "pdf": "weekly/2026-12-30/problems.pdf",
+  "solutions": "weekly/2026-12-30/solutions.pdf"
+ },
+ {
   "week": "2026-12-23",
   "focus": "Fractions and place value",
   "trick": "Multiply by 5 by halving",
