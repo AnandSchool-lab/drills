@@ -1,0 +1,301 @@
+{
+ "week": "2026-12-30",
+ "level": "Grade 4",
+ "focus": "Working backwards and geometry",
+ "minutes": 60,
+ "notes": "No weekly marks from earlier weeks exist yet, so the mix is balanced. Problem 8 (high-fives) and 14 (squares in a grid) are traps for quick answers; problem 12 is a ratio puzzle best drawn with boxes. All answers were computed by script.",
+ "problems": [
+  {
+   "n": 1,
+   "tier": "Warm-up",
+   "topic": "Patterns",
+   "q": "What number comes next?   2, 5, 11, 23, ___",
+   "answer": "47",
+   "steps": [
+    "Look at the jumps: +3, +6, +12. Each jump doubles.",
+    "Or: double the number and add 1 (2→5, 5→11, 11→23).",
+    "Double 23 and add 1: 46 + 1 = 47. Check with the jump: next jump is +24, and 23 + 24 = 47. ✓"
+   ],
+   "hint": "What did you do to 2 to get 5? Does the same thing turn 5 into 11?"
+  },
+  {
+   "n": 2,
+   "tier": "Warm-up",
+   "topic": "Working backwards",
+   "q": "I think of a number and add 7. Then I multiply the result by 3 and get 36. What was my number?",
+   "answer": "5",
+   "steps": [
+    "Undo the last step first: 36 ÷ 3 = 12.",
+    "Undo the adding: 12 − 7 = 5.",
+    "My number was 5. Check: 5 + 7 = 12, and 12 × 3 = 36. ✓"
+   ],
+   "hint": "Which step happened last? Undo that one first."
+  },
+  {
+   "n": 3,
+   "tier": "Warm-up",
+   "topic": "Geometry and measurement",
+   "q": "A rectangle is 9 cm long and 4 cm wide. What is the distance all the way around it (its perimeter) in cm?",
+   "choices": [
+    "A) 13",
+    "B) 26",
+    "C) 36",
+    "D) 22"
+   ],
+   "answer": "B",
+   "steps": [
+    "A rectangle has two long sides and two short sides.",
+    "9 + 9 + 4 + 4 = 26.",
+    "The perimeter is 26 cm. Check: (9 + 4) × 2 = 26. ✓"
+   ],
+   "hint": "Draw it and write each side's length. How many sides are there?"
+  },
+  {
+   "n": 4,
+   "tier": "Warm-up",
+   "topic": "Money and time",
+   "q": "Three sandwiches cost $4 each. You pay with a $20 bill. How many dollars do you get back?",
+   "answer": "8",
+   "steps": [
+    "Cost of 3 sandwiches: 3 × 4 = 12 dollars.",
+    "Change: 20 − 12 = 8 dollars.",
+    "You get $8 back. Check: 12 + 8 = 20. ✓"
+   ],
+   "hint": "First find what you spent. Then count up to 20."
+  },
+  {
+   "n": 5,
+   "tier": "Warm-up",
+   "topic": "Logic",
+   "q": "Ann is taller than Ben. Ben is taller than Cal. Dev is shorter than Cal. Who is the second tallest?",
+   "choices": [
+    "A) Ann",
+    "B) Ben",
+    "C) Cal",
+    "D) Dev"
+   ],
+   "answer": "B",
+   "steps": [
+    "Put them in a line from tallest: Ann, Ben, Cal.",
+    "Dev is shorter than Cal, so Dev goes last: Ann, Ben, Cal, Dev.",
+    "Second tallest is Ben, answer B. ✓"
+   ],
+   "hint": "Draw four people in a row and place them one clue at a time."
+  },
+  {
+   "n": 6,
+   "tier": "Medium",
+   "topic": "Working backwards",
+   "q": "Mia gave half of her stickers to her sister. Then she bought 6 more stickers and now has 14. How many stickers did she start with?",
+   "answer": "16",
+   "steps": [
+    "Undo buying: 14 − 6 = 8 stickers after giving half away.",
+    "Undo giving half: 8 is the half she kept, so she started with 8 × 2 = 16.",
+    "Check: half of 16 is 8, then 8 + 6 = 14. ✓"
+   ],
+   "hint": "Go backwards, one step at a time, starting from 14."
+  },
+  {
+   "n": 7,
+   "tier": "Medium",
+   "topic": "Geometry and measurement",
+   "q": "A rectangle has an area of 48 square cm. One side is 8 cm long. What is its perimeter in cm?",
+   "answer": "28",
+   "steps": [
+    "Area = length × width, so 8 × ? = 48. The other side is 48 ÷ 8 = 6 cm.",
+    "Perimeter: 8 + 6 + 8 + 6 = 28.",
+    "The perimeter is 28 cm. Check: 8 × 6 = 48. ✓"
+   ],
+   "hint": "Find the missing side first. What times 8 makes 48?"
+  },
+  {
+   "n": 8,
+   "tier": "Medium",
+   "topic": "Counting",
+   "q": "6 friends each give a high-five to every other friend exactly once. How many high-fives happen?",
+   "choices": [
+    "A) 12",
+    "B) 15",
+    "C) 30",
+    "D) 36"
+   ],
+   "answer": "B",
+   "steps": [
+    "Friend 1 high-fives 5 others, friend 2 has 4 new ones, then 3, 2, 1.",
+    "5 + 4 + 3 + 2 + 1 = 15.",
+    "Check: 6 × 5 = 30 counts every high-five twice, and 30 ÷ 2 = 15. ✓"
+   ],
+   "hint": "Careful: a high-five between Ann and Bo is only one high-five, not two."
+  },
+  {
+   "n": 9,
+   "tier": "Medium",
+   "topic": "Number sense",
+   "q": "The sum of three consecutive whole numbers is 72. What is the largest of them?",
+   "answer": "25",
+   "steps": [
+    "Consecutive numbers go up by 1. The middle one is the \"average\": 72 ÷ 3 = 24.",
+    "So the numbers are 23, 24, 25.",
+    "The largest is 25. Check: 23 + 24 + 25 = 72. ✓"
+   ],
+   "hint": "If the three numbers were all equal, what would each be?"
+  },
+  {
+   "n": 10,
+   "tier": "Medium",
+   "topic": "Money and time",
+   "q": "School starts at 8:50 am. The first lesson lasts 1 hour 25 minutes, then there is a 15 minute break, then a 50 minute lesson. At what time does that second lesson end?",
+   "answer": "11:20 am",
+   "steps": [
+    "First lesson ends: 8:50 + 1 h = 9:50, + 25 min = 10:15.",
+    "Break ends: 10:15 + 15 min = 10:30.",
+    "Second lesson ends: 10:30 + 50 min = 11:20. Answer: 11:20 am. ✓"
+   ],
+   "hint": "Add one part at a time and write the clock time after each."
+  },
+  {
+   "n": 11,
+   "tier": "Medium",
+   "topic": "Word problems with a twist",
+   "q": "A farm has ducks (2 legs) and rabbits (4 legs). There are 20 heads and 56 legs altogether. How many rabbits are there?",
+   "answer": "8",
+   "steps": [
+    "If all 20 animals were ducks there would be 40 legs. We have 56, which is 16 too many.",
+    "Each rabbit instead of a duck adds 2 legs: 16 ÷ 2 = 8 rabbits.",
+    "Check: 8 rabbits (32 legs) + 12 ducks (24 legs) = 56 legs. ✓"
+   ],
+   "hint": "Pretend they are all ducks first. How many legs is that?"
+  },
+  {
+   "n": 12,
+   "tier": "Olympiad",
+   "topic": "Working backwards",
+   "q": "Tom has 3 times as many marbles as Jo. Tom gives 12 marbles to Jo and now they have the same number. How many marbles do they have altogether?",
+   "answer": "48",
+   "steps": [
+    "Tom gave away 12 and Jo got 12, so before the gift Tom had 24 more than Jo.",
+    "Tom has 3 shares and Jo 1 share, so the difference is 2 shares = 24, and 1 share = 12.",
+    "Jo had 12, Tom had 36, so altogether 48. Check: 36 − 12 = 24 and 12 + 12 = 24. ✓"
+   ],
+   "hint": "Draw Jo as one box and Tom as three boxes. What does the gift change?"
+  },
+  {
+   "n": 13,
+   "tier": "Olympiad",
+   "topic": "Digits",
+   "q": "How many 2-digit numbers have digits that add up to 9?",
+   "answer": "9",
+   "steps": [
+    "List them by tens digit: 1 with 8, 2 with 7, ... 9 with 0.",
+    "18, 27, 36, 45, 54, 63, 72, 81, 90.",
+    "Count them: 9. Do not forget 90 (9 + 0 = 9)! ✓"
+   ],
+   "hint": "Start from 18. What is the next one? Don't forget the ones that end in 0."
+  },
+  {
+   "n": 14,
+   "tier": "Olympiad",
+   "topic": "Geometry and measurement",
+   "q": "How many squares of any size can you find in a 4 × 4 grid of small squares?",
+   "choices": [
+    "A) 16",
+    "B) 20",
+    "C) 30",
+    "D) 36"
+   ],
+   "answer": "C",
+   "steps": [
+    "Count by size. 1 × 1 squares: 4 × 4 = 16.",
+    "2 × 2: 3 × 3 = 9. 3 × 3: 2 × 2 = 4. 4 × 4: just 1.",
+    "16 + 9 + 4 + 1 = 30. ✓"
+   ],
+   "hint": "There are more than the 16 little ones. Look for bigger squares made of several little ones."
+  },
+  {
+   "n": 15,
+   "tier": "Olympiad",
+   "topic": "Counting",
+   "q": "A book has 60 pages numbered 1 to 60. How many digits are printed to number all the pages?",
+   "answer": "111",
+   "steps": [
+    "Pages 1-9 have 1 digit each: 9 digits.",
+    "Pages 10-60 have 2 digits each. That is 51 pages: 51 × 2 = 102 digits.",
+    "9 + 102 = 111 digits. Check: 60 pages, 60 + 51 extra tens-digits = 111. ✓"
+   ],
+   "hint": "How many pages have one digit? How many have two?"
+  }
+ ],
+ "trick": {
+  "name": "Multiply by 9 with a ten-minus-one",
+  "idea": "To multiply by 9, multiply by **10** and then **subtract the number once**. n × 9 = n × 10 − n.",
+  "why": "9 is one less than 10, so 9 groups of a number is 10 groups with one group taken away. Times 10 is easy: just add a zero.",
+  "examples": [
+   {
+    "q": "23 × 9",
+    "steps": [
+     "23 × 10 = 230.",
+     "Take away one 23: 230 − 23 = 207."
+    ],
+    "answer": "207"
+   },
+   {
+    "q": "46 × 9",
+    "steps": [
+     "46 × 10 = 460.",
+     "Take away one 46: 460 − 46 = 414."
+    ],
+    "answer": "414"
+   },
+   {
+    "q": "35 × 9",
+    "steps": [
+     "35 × 10 = 350.",
+     "350 − 35 = 315."
+    ],
+    "answer": "315"
+   }
+  ],
+  "practice": [
+   {
+    "q": "13 × 9",
+    "answer": "117"
+   },
+   {
+    "q": "24 × 9",
+    "answer": "216"
+   },
+   {
+    "q": "35 × 9",
+    "answer": "315"
+   },
+   {
+    "q": "46 × 9",
+    "answer": "414"
+   },
+   {
+    "q": "57 × 9",
+    "answer": "513"
+   },
+   {
+    "q": "68 × 9",
+    "answer": "612"
+   },
+   {
+    "q": "79 × 9",
+    "answer": "711"
+   },
+   {
+    "q": "18 × 9",
+    "answer": "162"
+   },
+   {
+    "q": "25 × 9",
+    "answer": "225"
+   },
+   {
+    "q": "32 × 9",
+    "answer": "288"
+   }
+  ]
+ }
+}
